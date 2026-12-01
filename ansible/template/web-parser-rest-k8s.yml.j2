@@ -27,7 +27,7 @@ spec:
         - containerPort: 8080
         livenessProbe:
           httpGet:
-            path: /rest/index/constituents/HSI
+            path: /rest/quote/realtime/list/2800
             port: 8080
           initialDelaySeconds: 30
           periodSeconds: 30
